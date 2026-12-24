@@ -55,6 +55,8 @@ export function HeroSection() {
         alt=""
         width={1280}
         height={1067}
+        fetchPriority="high"
+        decoding="async"
         onError={(event) => { event.currentTarget.hidden = true; }}
         className="pointer-events-none absolute inset-0 -z-10 size-full object-cover opacity-[0.32]"
       />
