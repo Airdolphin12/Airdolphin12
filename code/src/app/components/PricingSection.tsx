@@ -78,7 +78,7 @@ export function PricingSection() {
                   <ul className={`mb-7 font-['Inter:Italic',sans-serif] text-[12.25px] leading-[17.5px] tracking-[-0.018px] ${plan.popular ? "space-y-3" : "space-y-2"}`}>
                     {plan.features.map((feature) => (
                       <li key={feature} className="flex items-center gap-[11px]">
-                        <img src={checkIcon} alt="" className="shrink-0" onError={(event) => { event.currentTarget.hidden = true; }} />
+                        <img src={checkIcon} alt="" loading="lazy" decoding="async" className="shrink-0" onError={(event) => { event.currentTarget.hidden = true; }} />
                         <span>{feature}</span>
                       </li>
                     ))}
