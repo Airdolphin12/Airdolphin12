@@ -43,7 +43,7 @@ const plans = [
       "Campaign & motion contents",
       "Dedicated support"
     ],
-    cta: "Contact Sales",
+    cta: "Contact Us",
     compact: true
   }
 ];
@@ -54,7 +54,7 @@ export function PricingSection() {
       <div className="mx-auto max-w-[1092px]">
         <div className="mb-[56px] text-center">
           <h2 id="pricing-title" className="mb-[14px] text-[32px] leading-none font-normal tracking-tight md:text-[42px]">
-            Simple, transparent pricing
+            Simple Pricing for Every Stage of Your Brand
           </h2>
           <p className="text-[15.75px] leading-[24.5px] tracking-[-0.29px] text-muted-foreground">
             Whether you need a focused brand refresh, a full digital product, or ongoing creative support. We tailor each engagement to your scope.

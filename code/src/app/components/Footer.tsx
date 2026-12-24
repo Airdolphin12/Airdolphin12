@@ -19,7 +19,7 @@ export function Footer() {
         <div className="grid grid-cols-2 gap-x-5 gap-y-8 md:grid-cols-[2fr_1fr_1fr_1fr] md:gap-7">
           <div className="col-span-2 md:col-span-1">
             <a href="#top" className="mb-[14px] flex w-fit items-center gap-[7px] rounded-md font-['Inter:Bold',sans-serif] font-bold focus-visible:outline-2">
-              <span className="relative grid size-7 shrink-0 place-items-center rounded-lg bg-primary text-primary-foreground">
+              <span className="relative grid size-10 shrink-0 place-items-center rounded-lg bg-primary text-primary-foreground">
                 <span aria-hidden="true">S</span>
                 <img src={sabaHeaderMark} alt="" className="absolute bg-primary" onError={(event) => { event.currentTarget.hidden = true; }} />
               </span>
