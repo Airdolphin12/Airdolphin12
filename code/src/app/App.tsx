@@ -1,9 +1,9 @@
-import { Header } from "./components/Header";
-import { HeroSection } from "./components/HeroSection";
-import { FeaturesSection } from "./components/FeaturesSection";
-import { PricingSection } from "./components/PricingSection";
-import { ContactSection } from "./components/ContactSection";
-import { Footer } from "./components/Footer";
+import { Header } from "./components/Header"
+import { HeroSection } from "./components/HeroSection"
+import { FeaturesSection } from "./components/FeaturesSection"
+import { PricingSection } from "./components/PricingSection"
+import { ContactSection } from "./components/ContactSection"
+import { Footer } from "./components/Footer"
 
 export default function App() {
   return (
@@ -17,5 +17,5 @@ export default function App() {
       </main>
       <Footer />
     </div>
-  );
+  )
 }
