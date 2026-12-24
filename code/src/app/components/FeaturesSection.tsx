@@ -43,7 +43,7 @@ const features = [
 ];
 
 function FeatureArt({ src, className }: { src: string; className?: string }) {
-  return <img src={src} alt="" className={className} onError={(event) => { event.currentTarget.hidden = true; }} />;
+  return <img src={src} alt="" loading="lazy" decoding="async" className={className} onError={(event) => { event.currentTarget.hidden = true; }} />;
 }
 
 export function FeaturesSection() {
