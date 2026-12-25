@@ -8,7 +8,6 @@ const navigation = [
   { label: "Our Work", href: "#features" },
   { label: "Pricing", href: "#pricing" },
   { label: "Contact", href: "#contacts" },
-  { label: "Docs", href: shopUrl },
 ];
 
 export function Header() {
